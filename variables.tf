@@ -1,7 +1,7 @@
 variable "s3_bucket_name" {
   description = "Nombre unico global obligatorio para la asignacion del Bucket S3"
   type        = string
-  default     = "vampirenightxx-storage-bucket-xxxx"
+  default     = "BRPainemilla-storage-bucket-xxxx"
 }
 
 variable "s3_bucket_is_public" {
